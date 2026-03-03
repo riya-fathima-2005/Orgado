@@ -98,7 +98,6 @@ function Teamwatch() {
                       className="icon-circle"
                      onClick={() => setSelectedProduct(card)}
 
-                      onClick={() => setSelectedProduct(card)} 
 
                     >
                       <FaEye />
@@ -121,14 +120,10 @@ function Teamwatch() {
 
       {/* MODAL */}
       {selectedProduct && (
-        <ProductModal
-
-          product={selectedProduct}
-
-          product={ProductModel}
- 
-          closeModal={() => setSelectedProduct(null)}
-        />
+     <ProductModel
+  product={selectedProduct}
+  closeModal={() => setSelectedProduct(null)}
+/>
       )}
     </>
   );
